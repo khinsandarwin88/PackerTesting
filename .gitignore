@@ -1,0 +1,5 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.tool-versions
+.DS_Store
